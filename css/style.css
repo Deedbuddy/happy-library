@@ -1,0 +1,207 @@
+/* Default browser background and text colors are intentionally unchanged. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.logo a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navigation-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-left: auto;
+}
+
+.navigation-buttons form {
+    margin: 0;
+}
+
+main,
+body>header,
+body>section {
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    padding: 0 1.25rem;
+}
+
+main>header,
+header {
+    margin-bottom: 1rem;
+}
+
+h1,
+h2 {
+    line-height: 1.2;
+}
+
+form {
+    margin: .5rem 0;
+}
+
+label {
+    display: block;
+    margin: .5rem 0 .25rem;
+}
+
+input:not([type=hidden]),
+select {
+    padding: .55rem;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font: inherit;
+    max-width: 100%;
+}
+
+button {
+    background: #2864b4;
+    color: white;
+    border: 0;
+    border-radius: 4px;
+    padding: .55rem .9rem;
+    cursor: pointer;
+    font: inherit;
+}
+
+button:hover {
+    filter: brightness(.9);
+}
+
+button.danger {
+    background: #a83232;
+}
+
+.entry-form,
+.register-content form,
+.login-content {
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+}
+
+.entry-form button,
+.login-content button {
+    align-self: flex-start;
+    margin-top: .5rem;
+}
+
+.search-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    align-items: center;
+}
+
+.book-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 4px;
+}
+
+.book-card p {
+    margin: .25rem 0;
+}
+
+.book-image:empty {
+    display: none;
+}
+
+.table-wrap,
+.history-book-card {
+    overflow-x: auto;
+    margin: 1rem 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #bbb;
+    padding: .65rem;
+    text-align: left;
+}
+
+.error-message {
+    color: #a12626;
+}
+
+.success-message {
+    color: #17612e;
+}
+
+.return-details {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+@media (max-width: 600px) {
+    .site-nav {
+        padding: 1rem;
+    }
+
+    .navigation-buttons {
+        gap: .6rem;
+    }
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-page header,
+.login-page section {
+    text-align: center;
+}
+
+.login-page section {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-page .login-content {
+    text-align: left;
+}
+
+.login-page button {
+    align-self: center;
+}
